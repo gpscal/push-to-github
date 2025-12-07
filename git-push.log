@@ -1,0 +1,50 @@
+[2025-12-07 14:02:02] [DEBUG] Created temp directory: /tmp/push-github-32353
+[2025-12-07 14:02:02] [INFO] Script started with arguments: 
+[2025-12-07 14:02:02] [INFO] Working directory: /home/cal/Desktop/push-github-script
+[2025-12-07 14:02:02] [DEBUG] Removed temp directory: /tmp/push-github-32353
+[2025-12-07 14:02:02] [ERROR] Script exited with code: 1
+[2025-12-07 14:02:10] [DEBUG] Created temp directory: /tmp/push-github-33448
+[2025-12-07 14:02:10] [INFO] Script started with arguments: 
+[2025-12-07 14:02:10] [INFO] Working directory: /home/cal/Desktop/push-github-script
+[2025-12-07 14:02:10] [DEBUG] Removed temp directory: /tmp/push-github-33448
+[2025-12-07 14:02:10] [ERROR] Script exited with code: 1
+[2025-12-07 14:03:28] [DEBUG] Created temp directory: /tmp/push-github-34115
+[2025-12-07 14:03:28] [INFO] Script started with arguments: -m Improvement -u https://github.com/gpscal/push-to-github.git
+[2025-12-07 14:03:28] [INFO] Working directory: /home/cal/Desktop/push-github-script
+[2025-12-07 14:03:28] [DEBUG] Removed temp directory: /tmp/push-github-34115
+[2025-12-07 14:03:28] [ERROR] Script exited with code: 1
+[2025-12-07 14:05:47] [ERROR] Invalid option: --
+[2025-12-07 14:05:53] [WARN] Dry run mode enabled - no changes will be made
+[2025-12-07 14:05:53] [DEBUG] Created temp directory: /tmp/push-github-34422
+[2025-12-07 14:05:53] [INFO] Script started with arguments: -d -m Test commit -u https://github.com/gpscal/push-to-github.git -n
+[2025-12-07 14:05:53] [INFO] Working directory: /home/cal/Desktop/push-github-script
+[2025-12-07 14:05:53] [INFO] Step 1: Checking Dependencies
+[2025-12-07 14:05:53] [INFO] All dependencies satisfied
+[2025-12-07 14:05:53] [INFO] Step 2: Initializing Git Repository
+[2025-12-07 14:05:53] [WARN] Directory is already a Git repository
+[2025-12-07 14:05:53] [INFO] Step 3: Managing .gitignore
+[2025-12-07 14:05:53] [INFO] Step 4: Staging Files
+[2025-12-07 14:05:53] [INFO] Step 5: Preparing Commit Message
+[2025-12-07 14:05:53] [INFO] Step 6: Creating Commit
+[2025-12-07 14:05:53] [WARN] No staged changes to commit
+[2025-12-07 14:05:53] [INFO] Step 7: Configuring Remote Repository
+[2025-12-07 14:05:53] [INFO] URL format is valid
+[2025-12-07 14:05:53] [INFO] Step 8: Setting Up Remote Origin
+[2025-12-07 14:05:53] [INFO] Step 9: Configuring Branch
+[2025-12-07 14:05:53] [INFO] Step 10: Pushing to GitHub
+[2025-12-07 14:05:53] [DEBUG] Removed temp directory: /tmp/push-github-34422
+[2025-12-07 14:05:53] [INFO] Script completed successfully
+[2025-12-07 14:06:34] [WARN] Dry run mode enabled - no changes will be made
+[2025-12-07 14:06:34] [DEBUG] Created temp directory: /tmp/push-github-34524
+[2025-12-07 14:06:34] [INFO] Script started with arguments: --dry-run -m Test commit -u https://github.com/gpscal/push-to-github.git --non-interactive
+[2025-12-07 14:06:34] [INFO] Working directory: /home/cal/Desktop/push-github-script
+[2025-12-07 14:06:34] [INFO] Step 1: Checking Dependencies
+[2025-12-07 14:06:41] [DEBUG] Created temp directory: /tmp/push-github-34581
+[2025-12-07 14:06:41] [INFO] Script started with arguments: -m Improvement -u https://github.com/gpscal/push-to-github.git -n
+[2025-12-07 14:06:41] [INFO] Working directory: /home/cal/Desktop/push-github-script
+[2025-12-07 14:06:41] [INFO] Step 1: Checking Dependencies
+[2025-12-07 14:06:41] [INFO] All dependencies satisfied
+[2025-12-07 14:06:41] [INFO] Step 2: Initializing Git Repository
+[2025-12-07 14:06:41] [WARN] Directory is already a Git repository
+[2025-12-07 14:06:41] [INFO] Step 3: Managing .gitignore
+[2025-12-07 14:06:41] [INFO] Step 4: Staging Files
