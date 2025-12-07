@@ -14,13 +14,28 @@ cat .gitignore
 
 echo -e "\033[1;33m Adding the files to commit with 'git add .' \033[0m"
 git add .
-sleep 2
+sleep 1
 
 echo -e "\033[1;31m Next is commiting, please enter commit message \033[0m"
 read cmessage
 
 git commit -m "$cmessage"
 
+echo -e "\033[1;36m Now enter the github URL for your project \033[0m"
+read gurl
 
+git remote add origin "$gurl"
+sleep 1
+git remote -v
+echo "Looks good?"
+sleep 1
+
+echo "Great, then let's continue with some other things...."
+
+git branch -M main
+
+echo -e "\033[1;36m Finally, the moment of truth \033[0m"
+sleep 1
+git push -u origin main
 
 
